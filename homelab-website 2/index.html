@@ -1,0 +1,26 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Sign in - Homelab Dashboard</title>
+<link rel="stylesheet" href="css/style.css">
+</head>
+<body class="auth">
+<main>
+<section class="card">
+<header><a class="logo" href="index.html" style="padding-bottom:6px"><i>H</i>Homelab Dashboard</a><p class="sub">Sign in to manage your servers and services.</p></header>
+<form id="login-form" action="dashboard.html" method="get" novalidate>
+<label for="u">Username</label><input id="u" name="username" value="admin" autocomplete="username">
+<label for="p">Password</label><input id="p" name="password" type="password" value="password" autocomplete="current-password">
+<label class="tog" for="showpw">Show password <input id="showpw" type="checkbox"></label>
+<div class="row"><button class="btn" type="submit" style="width:100%">Sign in</button></div>
+</form>
+<p class="sub">Simulated sign-in: any valid username and a password of 6 or more characters works.</p>
+</section>
+<footer><p>Homelab Dashboard v1.0</p></footer>
+</main>
+<script src="js/common.js" defer></script>
+<script src="js/login.js" defer></script>
+</body>
+</html>

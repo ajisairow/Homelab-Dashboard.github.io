@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Servers - Homelab Dashboard</title>
+<link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+<div class="app">
+<aside>
+  <a class="logo" href="dashboard.html"><i>H</i>Homelab Dashboard</a>
+  <nav aria-label="Main">
+    <a href="dashboard.html">Dashboard</a>
+    <a href="servers.html" aria-current="page">Servers</a>
+    <a href="services.html">Services</a>
+    <a href="network.html">Network</a>
+    <a href="settings.html">Settings</a>
+    <a href="about.html">About</a>
+    <a href="index.html">Sign out</a>
+  </nav>
+</aside>
+<div class="content">
+<header class="pagehead">
+  <div><h1>Servers</h1><p class="sub">4 machines on your network</p></div>
+  <span class="pill">All systems online</span>
+</header>
+<main>
+<p><a class="btn" href="add-server.html">Add server</a></p>
+<form class="card toolbar" id="filters" role="search">
+<div class="field"><label for="q">Search</label><input id="q" type="search" placeholder="Name, IP or type"></div>
+<div class="field"><label for="f">Status</label><select id="f"><option value="all">All</option><option value="online">Online</option><option value="warning">Warning</option><option value="offline">Offline</option></select></div>
+<div class="field"><label for="s">Sort by</label><select id="s"><option value="name">Name</option><option value="status">Status</option><option value="ip">IP address</option></select></div>
+</form>
+<section class="card"><h2>Machines</h2><p class="sub" id="count" aria-live="polite"></p><div class="scroll" id="machines"></div></section>
+<section class="card"><h2>Docker containers</h2><div class="scroll" id="containers"></div></section>
+</main>
+<footer><p>Homelab Dashboard v1.0 &middot; Last updated 2 minutes ago</p><p><a href="about.html">Docs</a><a href="about.html#source">Source code</a></p></footer>
+</div>
+</div>
+<script src="js/common.js" defer></script>
+<script src="js/servers.js" defer></script>
+</body>
+</html>

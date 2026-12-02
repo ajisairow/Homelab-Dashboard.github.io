@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Network - Homelab Dashboard</title>
+<link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+<div class="app">
+<aside>
+  <a class="logo" href="dashboard.html"><i>H</i>Homelab Dashboard</a>
+  <nav aria-label="Main">
+    <a href="dashboard.html">Dashboard</a>
+    <a href="servers.html">Servers</a>
+    <a href="services.html">Services</a>
+    <a href="network.html" aria-current="page">Network</a>
+    <a href="settings.html">Settings</a>
+    <a href="about.html">About</a>
+    <a href="index.html">Sign out</a>
+  </nav>
+</aside>
+<div class="content">
+<header class="pagehead">
+  <div><h1>Network</h1><p class="sub">Topology and connected devices</p></div>
+  <span class="pill warn">1 device offline</span>
+</header>
+<main>
+<section class="card"><h2>Topology</h2><div id="topology"></div></section>
+<section class="card"><h2>Connected devices</h2><div class="scroll" id="net-devices"></div></section>
+<section class="card"><h2>Ping a device (simulated)</h2>
+<form id="ping-form" class="form" novalidate>
+<label for="target" style="margin-top:0">IP address</label><input id="target" value="192.168.1.10" inputmode="decimal" autocomplete="off">
+<div class="row" style="justify-content:flex-start"><button class="btn" type="submit" id="ping-btn">Ping</button></div>
+</form>
+<pre class="log-out" id="ping-out" aria-live="polite">Results appear here.</pre></section>
+<section class="card"><h2>Network details</h2><ul class="log"><li>Gateway: 192.168.1.1<time>Router</time></li><li>DNS: 192.168.1.2<time>Pi-hole</time></li><li>Subnet: 192.168.1.0/24<time>254 addresses</time></li></ul></section>
+</main>
+<footer><p>Homelab Dashboard v1.0 &middot; Last updated 2 minutes ago</p><p><a href="about.html">Docs</a><a href="about.html#source">Source code</a></p></footer>
+</div>
+</div>
+<script src="js/common.js" defer></script>
+<script src="js/network.js" defer></script>
+</body>
+</html>

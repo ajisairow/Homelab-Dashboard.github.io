@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Add server - Homelab Dashboard</title>
+<link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+<div class="app">
+<aside>
+  <a class="logo" href="dashboard.html"><i>H</i>Homelab Dashboard</a>
+  <nav aria-label="Main">
+    <a href="dashboard.html">Dashboard</a>
+    <a href="servers.html" aria-current="page">Servers</a>
+    <a href="services.html">Services</a>
+    <a href="network.html">Network</a>
+    <a href="settings.html">Settings</a>
+    <a href="about.html">About</a>
+    <a href="index.html">Sign out</a>
+  </nav>
+</aside>
+<div class="content">
+<header class="pagehead">
+  <div><h1>Add server</h1><p class="sub">Connect a machine so Homelab Dashboard can monitor it</p></div>
+  <span class="pill">All systems online</span>
+</header>
+<main>
+<p><a href="servers.html">&larr; Back to servers</a></p>
+<form class="card form" id="add-form" action="servers.html" method="get" novalidate>
+<label for="sn" style="margin-top:0">Server name</label><input id="sn" name="name" placeholder="e.g. media-server">
+<label for="si">IP address</label><input id="si" name="ip" placeholder="192.168.1.40">
+<label for="st">Type</label><select id="st" name="type"><option>Proxmox host</option><option>NAS</option><option>Raspberry Pi</option><option>Other</option></select>
+<label for="sp">SSH port</label><input id="sp" name="port" value="22">
+<label class="tog" for="al">Alert me if this server goes offline <input id="al" type="checkbox" checked></label>
+<div class="row"><a class="btn ghost" href="servers.html">Cancel</a><button class="btn" type="submit" id="save-btn">Save server</button></div>
+</form>
+</main>
+<footer><p>Homelab Dashboard v1.0 &middot; Last updated 2 minutes ago</p><p><a href="about.html">Docs</a><a href="about.html#source">Source code</a></p></footer>
+</div>
+</div>
+<script src="js/common.js" defer></script>
+<script src="js/add-server.js" defer></script>
+</body>
+</html>
