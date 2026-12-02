@@ -1,0 +1,37 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>proxmox-01 - Homelab Dashboard</title>
+<link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+<div class="app">
+<aside>
+  <a class="logo" href="dashboard.html"><i>H</i>Homelab Dashboard</a>
+  <nav aria-label="Main">
+    <a href="dashboard.html">Dashboard</a>
+    <a href="servers.html" aria-current="page">Servers</a>
+    <a href="services.html">Services</a>
+    <a href="network.html">Network</a>
+    <a href="settings.html">Settings</a>
+    <a href="about.html">About</a>
+    <a href="index.html">Sign out</a>
+  </nav>
+</aside>
+<div class="content">
+<header class="pagehead">
+  <div><h1>proxmox-01</h1><p class="sub">192.168.1.10 &middot; Ryzen 7, 64 GB RAM</p></div>
+  <span class="pill">All systems online</span>
+</header>
+<main>
+<div id="detail"><p class="card">Loading server details…</p></div>
+</main>
+<footer><p>Homelab Dashboard v1.0 &middot; Last updated 2 minutes ago</p><p><a href="about.html">Docs</a><a href="about.html#source">Source code</a></p></footer>
+</div>
+</div>
+<script src="js/common.js" defer></script>
+<script src="js/server-detail.js" defer></script>
+</body>
+</html>

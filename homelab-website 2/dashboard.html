@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Dashboard - Homelab Dashboard</title>
+<link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+<div class="app">
+<aside>
+  <a class="logo" href="dashboard.html"><i>H</i>Homelab Dashboard</a>
+  <nav aria-label="Main">
+    <a href="dashboard.html" aria-current="page">Dashboard</a>
+    <a href="servers.html">Servers</a>
+    <a href="services.html">Services</a>
+    <a href="network.html">Network</a>
+    <a href="settings.html">Settings</a>
+    <a href="about.html">About</a>
+    <a href="index.html">Sign out</a>
+  </nav>
+</aside>
+<div class="content">
+<header class="pagehead">
+  <div><h1>Dashboard</h1><p class="sub">Last updated 2 minutes ago</p></div>
+  <span class="pill">All systems online</span>
+</header>
+<main>
+<p><button type="button" class="btn ghost" id="pause" aria-pressed="false">Pause live updates</button></p>
+<section class="stats" id="stats" aria-label="Key stats"></section>
+<div class="cols" style="margin-bottom:14px">
+<section class="card"><h2>CPU usage (live, simulated)</h2>
+<svg viewBox="0 0 600 160" width="100%" role="img" aria-label="Live CPU usage bar graph"><path d="M0 40H600M0 80H600M0 120H600" style="stroke:var(--line)"/><g id="cpu-bars" class="cpu-bars"></g></svg></section>
+<section class="card"><h2>Recent alerts</h2><div id="alerts"></div></section>
+</div>
+<section class="card"><h2>Services <a class="sub" href="services.html">View all</a></h2><div id="services-grid"></div></section>
+<section class="card"><h2>Devices</h2><div class="scroll" id="devices"></div></section>
+</main>
+<footer><p>Homelab Dashboard v1.0 &middot; Last updated 2 minutes ago</p><p><a href="about.html">Docs</a><a href="about.html#source">Source code</a></p></footer>
+</div>
+</div>
+<script src="js/common.js" defer></script>
+<script src="js/dashboard.js" defer></script>
+</body>
+</html>

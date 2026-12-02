@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Services - Homelab Dashboard</title>
+<link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+<div class="app">
+<aside>
+  <a class="logo" href="dashboard.html"><i>H</i>Homelab Dashboard</a>
+  <nav aria-label="Main">
+    <a href="dashboard.html">Dashboard</a>
+    <a href="servers.html">Servers</a>
+    <a href="services.html" aria-current="page">Services</a>
+    <a href="network.html">Network</a>
+    <a href="settings.html">Settings</a>
+    <a href="about.html">About</a>
+    <a href="index.html">Sign out</a>
+  </nav>
+</aside>
+<div class="content">
+<header class="pagehead">
+  <div><h1>Services</h1><p class="sub">Search and open the apps running in your lab</p></div>
+  <span class="pill">All systems online</span>
+</header>
+<main>
+<form class="card toolbar" id="filters" role="search">
+<div class="field"><label for="q">Search</label><input id="q" type="search" placeholder="Search services"></div>
+<div class="field"><label for="c">Category</label><select id="c"><option value="all">All</option><option>Media</option><option>Network</option><option>Automation</option></select></div>
+<div class="field"><label for="s">Sort by</label><select id="s"><option value="name">Name</option><option value="status">Status</option></select></div>
+<button type="button" class="btn ghost" id="clear-filters">Reset</button>
+</form>
+<p class="sub" id="count" aria-live="polite"></p>
+<div id="tiles"></div>
+</main>
+<footer><p>Homelab Dashboard v1.0 &middot; Last updated 2 minutes ago</p><p><a href="about.html">Docs</a><a href="about.html#source">Source code</a></p></footer>
+</div>
+</div>
+<script src="js/common.js" defer></script>
+<script src="js/services.js" defer></script>
+</body>
+</html>
+
